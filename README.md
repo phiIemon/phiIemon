@@ -18,9 +18,12 @@
     matt　　-　w2i　-　c+h encouraged  
    
 sign my　　<a href="https://rook-e4.atabook.org">atabook</a>
+</div>
 
 </p>
 <img src="https://files.catbox.moe/e9pmxk.png"/>
 <p align="center">
 
-
+<div align="center">
+    graphics made by me, art by igatotgl
+</div>

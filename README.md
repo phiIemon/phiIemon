@@ -6,7 +6,7 @@
     <p align="center">
 <h3 align="center">
 </p>
-<img width="800" height="168" alt="ezgif com-remove-background" src="https://github.com/user-attachments/assets/c2a4ac9e-245a-4cec-b477-c3ca36c2619a" />
+<img width="600" height="168" alt="ezgif com-remove-background" src="https://github.com/user-attachments/assets/c2a4ac9e-245a-4cec-b477-c3ca36c2619a" />
 </p>
 
 <p align="center">

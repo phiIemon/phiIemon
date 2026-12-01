@@ -6,7 +6,7 @@
     <p align="center">
 <h3 align="center">
 </p>
-<img width="484" height="116" alt="ezgif com-optimize" src="https://github.com/user-attachments/assets/2cf693c0-d442-4fe3-97c8-1618d89bea2a" />
+    <img align='center' width="484" src='giflink'>
 </p>
 
 <p align="center">

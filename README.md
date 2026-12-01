@@ -6,7 +6,7 @@
     <p align="center">
 <h3 align="center">
 </p>
-    <img align='center' width="484" src="https://files.catbox.moe/pcgvi5.gif">
+    <img align='center' width="484" src="https://files.catbox.moe/1ozzbz.gif">
 </p>
 
 <p align="center">

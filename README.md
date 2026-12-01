@@ -6,9 +6,7 @@
     <p align="center">
 <h3 align="center">
 </p>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/2b855275-7b39-4bcc-8d6b-d8b2173e9319"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/fff59ae2-eca7-4628-bf77-f0ed7c3f6398"/>
-  <img alt="Demo" src="https://github.com/user-attachments/assets/80f368f4-6909-4fde-8637-c0c29b77675d"/>
+<img width="800" height="168" alt="ezgif com-remove-background" src="https://github.com/user-attachments/assets/c2a4ac9e-245a-4cec-b477-c3ca36c2619a" />
 </p>
 
 <p align="center">

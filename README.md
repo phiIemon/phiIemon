@@ -15,7 +15,9 @@
     <p align="center">
 
 <div align="center">
-    matt　　-　w2i　-　c+h encouraged  
+    matt　-　18y
+    
+　w2i　-　c+h encouraged  
    
 sign my　　<a href="https://rook-e4.atabook.org">atabook</a>
 </div>
